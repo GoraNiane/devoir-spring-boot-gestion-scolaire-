@@ -1,0 +1,17 @@
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\controller\ApprenantController.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\controller\DepartementController.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\controller\InscriptionController.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\Dto\InscriptionRequestDto.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\entity\Apprenant.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\entity\Departement.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\entity\Inscription.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\GestionScolaireApplication.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\init\demarrage.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\init\initApprenant.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\init\initDepartements.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\service\ApprenantService.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\service\DepartementService.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\isep\dbe\p6\GestionScolaire\service\InscriptionService.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\repository\ApprenantRepository.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\repository\DepartementRepository.java
+C:\devoirspring boot\GestionScolaire_complet\GestionScolaire\src\main\java\sn\edu\repository\InscriptionRepository.java
